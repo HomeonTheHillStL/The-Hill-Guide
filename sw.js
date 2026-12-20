@@ -1,5 +1,5 @@
 /* The Hill Welcome Guide — offline cache for GitHub Pages subpath hosting. */
-const CACHE_NAME = 'hill-welcome-guide-v1';
+const CACHE_NAME = 'hill-welcome-guide-v2';
 const PRECACHE = [
   './',
   './index.html',
