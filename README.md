@@ -1,6 +1,6 @@
 # The Hill Guide
 
-Interactive 2027 neighborhood directory for The Hill, St. Louis — compliments of Home on The Hill Real Estate LLC.
+Interactive neighborhood directory for The Hill, St. Louis — compliments of Home on The Hill Real Estate LLC.
 
 This repository is a standalone Progressive Web App intended for GitHub Pages at:
 
