@@ -4,9 +4,9 @@ Interactive neighborhood directory for The Hill, St. Louis — compliments of Ho
 
 This repository is a standalone Progressive Web App intended for GitHub Pages at:
 
-https://homeonthehillstl.github.io/TheHill-Welcome-Guide/
+https://homeonthehillstl.github.io/The-Hill-Guide/
 
-All asset paths are relative so the app works under the `/TheHill-Welcome-Guide/` project subpath.
+All asset paths are relative so the app works under the `/The-Hill-Guide/` project subpath.
 
 ## GitHub Pages
 
