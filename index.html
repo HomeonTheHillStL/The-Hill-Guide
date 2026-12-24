@@ -231,11 +231,13 @@ h1.one-line{white-space:nowrap;font-size:clamp(34px,6vw,60px);line-height:1.1}
 @media screen and (max-width:520px){h1.one-line{font-size:clamp(26px,9.2vw,46px)}}
 @media print{header.banner,.bannerbar{-webkit-print-color-adjust:exact;print-color-adjust:exact} h1.one-line{font-size:40pt}}
 /* hill-guide-typography-v17: Real Estate LLC slightly smaller; owner line on one line */
-header.banner .brand{font-size:28px}
-header.banner .brand .brand-line + .brand-line{font-size:.86em;font-weight:400}
+header.banner .brand{font-size:28px;line-height:1.08}
+header.banner .brand .brand-line{display:block;text-align:center}
+header.banner .brand .brand-line + .brand-line{font-size:.82em;font-weight:400;margin-top:.04em}
 header.banner .brand .llc{font-size:1em;font-weight:400}
-footer .brand .brand-main{font-weight:700}
-footer .brand .brand-sub{font-size:.86em;font-weight:400}
+footer .brand{line-height:1.08}
+footer .brand .brand-main{display:block;text-align:center;font-weight:700}
+footer .brand .brand-sub{display:block;text-align:center;font-size:.82em;font-weight:400;margin-top:.04em}
 .owner.owner-one-line{white-space:nowrap;font-size:16px}
 .owner.owner-one-line .owner-part{white-space:nowrap}
 .owner.owner-one-line .sep{padding:0 .35em}
