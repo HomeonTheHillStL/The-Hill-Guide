@@ -1,7 +1,7 @@
 {
-  "name": "The Hill Welcome Guide",
+  "name": "The Hill Guide",
   "short_name": "The Hill Guide",
-  "description": "Interactive 2027 neighborhood directory for The Hill, St. Louis — compliments of Home on the Hill Real Estate LLC",
+  "description": "Interactive 2027 neighborhood directory for The Hill, St. Louis — compliments of Home on The Hill Real Estate LLC",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
